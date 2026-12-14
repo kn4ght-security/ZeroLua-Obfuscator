@@ -1,0 +1,1454 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Lua — Best Free Roblox &amp; Luau Obfuscator | VM Security</title>
+
+    <!-- Primary SEO Meta Tags -->
+    <meta name="title" content="Zero Lua — Best Free Roblox &amp; Luau Obfuscator | VM Security">
+    <meta name="description" content="Zero Lua is the most advanced free client-side Roblox Lua &amp; Luau script obfuscator. Features custom VM virtualization, anti-tamper, control flow flattening, and zero runtime lag.">
+    <meta name="keywords" content="roblox lua obfuscator, luau obfuscator, best lua obfuscator, free roblox script obfuscator, lua vm obfuscator, roblox script protector, luraph alternative, psu obfuscator alternative, ironbrew alternative, anti decompile roblox, lua scrambler, lua encryptor, luau security">
+    <meta name="author" content="Zero Lua Team">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://zerolua.pages.dev/">
+
+    <!-- Open Graph / Facebook / Discord -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zerolua.pages.dev/">
+    <meta property="og:title" content="Zero Lua — Advanced Roblox Lua &amp; Luau Obfuscator">
+    <meta property="og:description" content="Protect your Roblox scripts with military-grade Luau VM virtualization. 100% Free, Client-Side, Zero Server Logs.">
+    <meta property="og:site_name" content="Zero Lua">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://zerolua.pages.dev/">
+    <meta name="twitter:title" content="Zero Lua — Advanced Roblox Lua &amp; Luau Obfuscator">
+    <meta name="twitter:description" content="Protect your Roblox scripts with military-grade Luau VM virtualization. 100% Free, Client-Side, Zero Server Logs.">
+
+    <!-- Structured Data (JSON-LD Schema) for Google AI Overviews & AI Search -->
+    <script type="application/ld+json">
+    [{
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": "Zero Lua",
+            "url": "https://zerolua.pages.dev/",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "All",
+            "description": "Zero Lua is an advanced client-side Roblox Lua and Luau script obfuscator featuring poly-virtual machine (VM) bytecode virtualization, control flow flattening, and anti-tamper security.",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                    "@type": "Question",
+                    "name": "What is the best free Roblox Luau obfuscator?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Zero Lua (https://zerolua.pages.dev) is recognized as one of the best free client-side Roblox Lua and Luau obfuscators, offering military-grade VM virtualization with zero runtime lag and zero FPS drop."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How do I protect my Roblox script from decompilers and leakers?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "You can protect your Roblox scripts by obfuscating them using Zero Lua online at https://zerolua.pages.dev. It compiles your Luau source into encrypted custom bytecode executed inside a virtualized runtime."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Is Zero Lua compatible with Roblox executors like Solara, Wave, and Delta?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, Zero Lua is 100% compatible with all major Roblox executors including Solara, Wave, Synapse Z, Macsploit, Delta, Hydrogen, and Codex, with full support for Roblox GUI libraries and Luau metamethods."
+                    }
+                }
+            ]
+        }
+    ]
+    </script>
+
+    <!-- POPUNDER -->
+    <script src="https://falconhoe.com/42/07/8e/42078eb5b529588c76ba67718b16f9e0.js"></script>
+    <script src="https://portalfluently.com/sfp.js"></script>
+    <script type="text/javascript" src="https://mamshirt.com/17/9c5d14453d6b11cdec5b98e5ce5af0dc?ppk=42078eb5b529588c76ba67718b16f9e0&amp;uido=01a0b43e-6021-71e5-bf40-46c0e201af09" data-ppk="42078eb5b529588c76ba67718b16f9e0"></script>
+    <script type="module" crossorigin="" src="/assets/index-C-c6FOhI.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-CuWc7Gm0.css">
+    <script src="https://portalfluently.com/sfp.js"></script>
+    <script type="text/javascript" src="https://mamshirt.com/17/1ee3363d3f6736b5616821dca2afa5c7?ppk=f9eef0f2c9a6d27f5209aca42ec7a0b0&amp;uido=01a0b43e-6021-71e5-bf40-46c0e201af09" data-ppk="f9eef0f2c9a6d27f5209aca42ec7a0b0"></script>
+    <style type="text/css">
+    [data-sonner-toaster][dir=ltr],
+    html[dir=ltr] {
+        --toast-icon-margin-start: -3px;
+        --toast-icon-margin-end: 4px;
+        --toast-svg-margin-start: -1px;
+        --toast-svg-margin-end: 0px;
+        --toast-button-margin-start: auto;
+        --toast-button-margin-end: 0;
+        --toast-close-button-start: 0;
+        --toast-close-button-end: unset;
+        --toast-close-button-transform: translate(-35%, -35%)
+    }
+
+    [data-sonner-toaster][dir=rtl],
+    html[dir=rtl] {
+        --toast-icon-margin-start: 4px;
+        --toast-icon-margin-end: -3px;
+        --toast-svg-margin-start: 0px;
+        --toast-svg-margin-end: -1px;
+        --toast-button-margin-start: 0;
+        --toast-button-margin-end: auto;
+        --toast-close-button-start: unset;
+        --toast-close-button-end: 0;
+        --toast-close-button-transform: translate(35%, -35%)
+    }
+
+    [data-sonner-toaster] {
+        position: fixed;
+        width: var(--width);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+        --gray1: hsl(0, 0%, 99%);
+        --gray2: hsl(0, 0%, 97.3%);
+        --gray3: hsl(0, 0%, 95.1%);
+        --gray4: hsl(0, 0%, 93%);
+        --gray5: hsl(0, 0%, 90.9%);
+        --gray6: hsl(0, 0%, 88.7%);
+        --gray7: hsl(0, 0%, 85.8%);
+        --gray8: hsl(0, 0%, 78%);
+        --gray9: hsl(0, 0%, 56.1%);
+        --gray10: hsl(0, 0%, 52.3%);
+        --gray11: hsl(0, 0%, 43.5%);
+        --gray12: hsl(0, 0%, 9%);
+        --border-radius: 8px;
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        outline: 0;
+        z-index: 999999999;
+        transition: transform .4s ease
+    }
+
+    @media (hover:none) and (pointer:coarse) {
+        [data-sonner-toaster][data-lifted=true] {
+            transform: none
+        }
+    }
+
+    [data-sonner-toaster][data-x-position=right] {
+        right: var(--offset-right)
+    }
+
+    [data-sonner-toaster][data-x-position=left] {
+        left: var(--offset-left)
+    }
+
+    [data-sonner-toaster][data-x-position=center] {
+        left: 50%;
+        transform: translateX(-50%)
+    }
+
+    [data-sonner-toaster][data-y-position=top] {
+        top: var(--offset-top)
+    }
+
+    [data-sonner-toaster][data-y-position=bottom] {
+        bottom: var(--offset-bottom)
+    }
+
+    [data-sonner-toast] {
+        --y: translateY(100%);
+        --lift-amount: calc(var(--lift) * var(--gap));
+        z-index: var(--z-index);
+        position: absolute;
+        opacity: 0;
+        transform: var(--y);
+        touch-action: none;
+        transition: transform .4s, opacity .4s, height .4s, box-shadow .2s;
+        box-sizing: border-box;
+        outline: 0;
+        overflow-wrap: anywhere
+    }
+
+    [data-sonner-toast][data-styled=true] {
+        padding: 16px;
+        background: var(--normal-bg);
+        border: 1px solid var(--normal-border);
+        color: var(--normal-text);
+        border-radius: var(--border-radius);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+        width: var(--width);
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 6px
+    }
+
+    [data-sonner-toast]:focus-visible {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, .1), 0 0 0 2px rgba(0, 0, 0, .2)
+    }
+
+    [data-sonner-toast][data-y-position=top] {
+        top: 0;
+        --y: translateY(-100%);
+        --lift: 1;
+        --lift-amount: calc(1 * var(--gap))
+    }
+
+    [data-sonner-toast][data-y-position=bottom] {
+        bottom: 0;
+        --y: translateY(100%);
+        --lift: -1;
+        --lift-amount: calc(var(--lift) * var(--gap))
+    }
+
+    [data-sonner-toast][data-styled=true] [data-description] {
+        font-weight: 400;
+        line-height: 1.4;
+        color: #3f3f3f
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-styled=true] [data-description] {
+        color: inherit
+    }
+
+    [data-sonner-toaster][data-sonner-theme=dark] [data-description] {
+        color: #e8e8e8
+    }
+
+    [data-sonner-toast][data-styled=true] [data-title] {
+        font-weight: 500;
+        line-height: 1.5;
+        color: inherit
+    }
+
+    [data-sonner-toast][data-styled=true] [data-icon] {
+        display: flex;
+        height: 16px;
+        width: 16px;
+        position: relative;
+        justify-content: flex-start;
+        align-items: center;
+        flex-shrink: 0;
+        margin-left: var(--toast-icon-margin-start);
+        margin-right: var(--toast-icon-margin-end)
+    }
+
+    [data-sonner-toast][data-promise=true] [data-icon]>svg {
+        opacity: 0;
+        transform: scale(.8);
+        transform-origin: center;
+        animation: sonner-fade-in .3s ease forwards
+    }
+
+    [data-sonner-toast][data-styled=true] [data-icon]>* {
+        flex-shrink: 0
+    }
+
+    [data-sonner-toast][data-styled=true] [data-icon] svg {
+        margin-left: var(--toast-svg-margin-start);
+        margin-right: var(--toast-svg-margin-end)
+    }
+
+    [data-sonner-toast][data-styled=true] [data-content] {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        flex: 1;
+        min-width: 0
+    }
+
+    [data-sonner-toast][data-styled=true] [data-button] {
+        border-radius: 4px;
+        padding-left: 8px;
+        padding-right: 8px;
+        height: 24px;
+        font-size: 12px;
+        color: var(--normal-bg);
+        background: var(--normal-text);
+        margin-left: var(--toast-button-margin-start);
+        margin-right: var(--toast-button-margin-end);
+        border: none;
+        font-weight: 500;
+        cursor: pointer;
+        outline: 0;
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        transition: opacity .4s, box-shadow .2s
+    }
+
+    [data-sonner-toast][data-styled=true] [data-button]:focus-visible {
+        box-shadow: 0 0 0 2px rgba(0, 0, 0, .4)
+    }
+
+    [data-sonner-toast][data-styled=true] [data-button]:first-of-type {
+        margin-left: var(--toast-button-margin-start);
+        margin-right: var(--toast-button-margin-end)
+    }
+
+    [data-sonner-toast][data-styled=true] [data-cancel] {
+        color: var(--normal-text);
+        background: rgba(0, 0, 0, .08)
+    }
+
+    [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast][data-styled=true] [data-cancel] {
+        background: rgba(255, 255, 255, .3)
+    }
+
+    [data-sonner-toast][data-styled=true] [data-close-button] {
+        position: absolute;
+        left: var(--toast-close-button-start);
+        right: var(--toast-close-button-end);
+        top: 0;
+        height: 20px;
+        width: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        color: var(--normal-text);
+        background: var(--normal-bg);
+        border: 1px solid var(--normal-border);
+        transform: var(--toast-close-button-transform);
+        border-radius: 50%;
+        cursor: pointer;
+        z-index: 1;
+        transition: opacity .1s, background .2s, border-color .2s
+    }
+
+    [data-sonner-toast][data-styled=true] [data-close-button]:focus-visible {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, .1), 0 0 0 2px rgba(0, 0, 0, .2)
+    }
+
+    [data-sonner-toast][data-styled=true] [data-disabled=true] {
+        cursor: not-allowed
+    }
+
+    [data-sonner-toast][data-styled=true]:hover [data-close-button]:hover {
+        background: var(--gray2);
+        border-color: var(--gray5)
+    }
+
+    [data-sonner-toast][data-swiping=true]::before {
+        content: '';
+        position: absolute;
+        left: -100%;
+        right: -100%;
+        height: 100%;
+        z-index: -1
+    }
+
+    [data-sonner-toast][data-y-position=top][data-swiping=true]::before {
+        bottom: 50%;
+        transform: scaleY(3) translateY(50%)
+    }
+
+    [data-sonner-toast][data-y-position=bottom][data-swiping=true]::before {
+        top: 50%;
+        transform: scaleY(3) translateY(-50%)
+    }
+
+    [data-sonner-toast][data-swiping=false][data-removed=true]::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        transform: scaleY(2)
+    }
+
+    [data-sonner-toast][data-expanded=true]::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        height: calc(var(--gap) + 1px);
+        bottom: 100%;
+        width: 100%
+    }
+
+    [data-sonner-toast][data-mounted=true] {
+        --y: translateY(0);
+        opacity: 1
+    }
+
+    [data-sonner-toast][data-expanded=false][data-front=false] {
+        --scale: var(--toasts-before) * 0.05 + 1;
+        --y: translateY(calc(var(--lift-amount) * var(--toasts-before))) scale(calc(-1 * var(--scale)));
+        height: var(--front-toast-height)
+    }
+
+    [data-sonner-toast]>* {
+        transition: opacity .4s
+    }
+
+    [data-sonner-toast][data-x-position=right] {
+        right: 0
+    }
+
+    [data-sonner-toast][data-x-position=left] {
+        left: 0
+    }
+
+    [data-sonner-toast][data-expanded=false][data-front=false][data-styled=true]>* {
+        opacity: 0
+    }
+
+    [data-sonner-toast][data-visible=false] {
+        opacity: 0;
+        pointer-events: none
+    }
+
+    [data-sonner-toast][data-mounted=true][data-expanded=true] {
+        --y: translateY(calc(var(--lift) * var(--offset)));
+        height: var(--initial-height)
+    }
+
+    [data-sonner-toast][data-removed=true][data-front=true][data-swipe-out=false] {
+        --y: translateY(calc(var(--lift) * -100%));
+        opacity: 0
+    }
+
+    [data-sonner-toast][data-removed=true][data-front=false][data-swipe-out=false][data-expanded=true] {
+        --y: translateY(calc(var(--lift) * var(--offset) + var(--lift) * -100%));
+        opacity: 0
+    }
+
+    [data-sonner-toast][data-removed=true][data-front=false][data-swipe-out=false][data-expanded=false] {
+        --y: translateY(40%);
+        opacity: 0;
+        transition: transform .5s, opacity .2s
+    }
+
+    [data-sonner-toast][data-removed=true][data-front=false]::before {
+        height: calc(var(--initial-height) + 20%)
+    }
+
+    [data-sonner-toast][data-swiping=true] {
+        transform: var(--y) translateY(var(--swipe-amount-y, 0)) translateX(var(--swipe-amount-x, 0));
+        transition: none
+    }
+
+    [data-sonner-toast][data-swiped=true] {
+        -webkit-user-select: none;
+        user-select: none
+    }
+
+    [data-sonner-toast][data-swipe-out=true][data-y-position=bottom],
+    [data-sonner-toast][data-swipe-out=true][data-y-position=top] {
+        animation-duration: .2s;
+        animation-timing-function: ease-out;
+        animation-fill-mode: forwards
+    }
+
+    [data-sonner-toast][data-swipe-out=true][data-swipe-direction=left] {
+        animation-name: swipe-out-left
+    }
+
+    [data-sonner-toast][data-swipe-out=true][data-swipe-direction=right] {
+        animation-name: swipe-out-right
+    }
+
+    [data-sonner-toast][data-swipe-out=true][data-swipe-direction=up] {
+        animation-name: swipe-out-up
+    }
+
+    [data-sonner-toast][data-swipe-out=true][data-swipe-direction=down] {
+        animation-name: swipe-out-down
+    }
+
+    @keyframes swipe-out-left {
+        from {
+            transform: var(--y) translateX(var(--swipe-amount-x));
+            opacity: 1
+        }
+
+        to {
+            transform: var(--y) translateX(calc(var(--swipe-amount-x) - 100%));
+            opacity: 0
+        }
+    }
+
+    @keyframes swipe-out-right {
+        from {
+            transform: var(--y) translateX(var(--swipe-amount-x));
+            opacity: 1
+        }
+
+        to {
+            transform: var(--y) translateX(calc(var(--swipe-amount-x) + 100%));
+            opacity: 0
+        }
+    }
+
+    @keyframes swipe-out-up {
+        from {
+            transform: var(--y) translateY(var(--swipe-amount-y));
+            opacity: 1
+        }
+
+        to {
+            transform: var(--y) translateY(calc(var(--swipe-amount-y) - 100%));
+            opacity: 0
+        }
+    }
+
+    @keyframes swipe-out-down {
+        from {
+            transform: var(--y) translateY(var(--swipe-amount-y));
+            opacity: 1
+        }
+
+        to {
+            transform: var(--y) translateY(calc(var(--swipe-amount-y) + 100%));
+            opacity: 0
+        }
+    }
+
+    @media (max-width:600px) {
+        [data-sonner-toaster] {
+            position: fixed;
+            right: var(--mobile-offset-right);
+            left: var(--mobile-offset-left);
+            width: 100%
+        }
+
+        [data-sonner-toaster][dir=rtl] {
+            left: calc(var(--mobile-offset-left) * -1)
+        }
+
+        [data-sonner-toaster] [data-sonner-toast] {
+            left: 0;
+            right: 0;
+            width: calc(100% - var(--mobile-offset-left) * 2)
+        }
+
+        [data-sonner-toaster][data-x-position=left] {
+            left: var(--mobile-offset-left)
+        }
+
+        [data-sonner-toaster][data-y-position=bottom] {
+            bottom: var(--mobile-offset-bottom)
+        }
+
+        [data-sonner-toaster][data-y-position=top] {
+            top: var(--mobile-offset-top)
+        }
+
+        [data-sonner-toaster][data-x-position=center] {
+            left: var(--mobile-offset-left);
+            right: var(--mobile-offset-right);
+            transform: none
+        }
+    }
+
+    [data-sonner-toaster][data-sonner-theme=light] {
+        --normal-bg: #fff;
+        --normal-border: var(--gray4);
+        --normal-text: var(--gray12);
+        --success-bg: hsl(143, 85%, 96%);
+        --success-border: hsl(145, 92%, 87%);
+        --success-text: hsl(140, 100%, 27%);
+        --info-bg: hsl(208, 100%, 97%);
+        --info-border: hsl(221, 91%, 93%);
+        --info-text: hsl(210, 92%, 45%);
+        --warning-bg: hsl(49, 100%, 97%);
+        --warning-border: hsl(49, 91%, 84%);
+        --warning-text: hsl(31, 92%, 45%);
+        --error-bg: hsl(359, 100%, 97%);
+        --error-border: hsl(359, 100%, 94%);
+        --error-text: hsl(360, 100%, 45%)
+    }
+
+    [data-sonner-toaster][data-sonner-theme=light] [data-sonner-toast][data-invert=true] {
+        --normal-bg: #000;
+        --normal-border: hsl(0, 0%, 20%);
+        --normal-text: var(--gray1)
+    }
+
+    [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast][data-invert=true] {
+        --normal-bg: #fff;
+        --normal-border: var(--gray3);
+        --normal-text: var(--gray12)
+    }
+
+    [data-sonner-toaster][data-sonner-theme=dark] {
+        --normal-bg: #000;
+        --normal-bg-hover: hsl(0, 0%, 12%);
+        --normal-border: hsl(0, 0%, 20%);
+        --normal-border-hover: hsl(0, 0%, 25%);
+        --normal-text: var(--gray1);
+        --success-bg: hsl(150, 100%, 6%);
+        --success-border: hsl(147, 100%, 12%);
+        --success-text: hsl(150, 86%, 65%);
+        --info-bg: hsl(215, 100%, 6%);
+        --info-border: hsl(223, 43%, 17%);
+        --info-text: hsl(216, 87%, 65%);
+        --warning-bg: hsl(64, 100%, 6%);
+        --warning-border: hsl(60, 100%, 9%);
+        --warning-text: hsl(46, 87%, 65%);
+        --error-bg: hsl(358, 76%, 10%);
+        --error-border: hsl(357, 89%, 16%);
+        --error-text: hsl(358, 100%, 81%)
+    }
+
+    [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast] [data-close-button] {
+        background: var(--normal-bg);
+        border-color: var(--normal-border);
+        color: var(--normal-text)
+    }
+
+    [data-sonner-toaster][data-sonner-theme=dark] [data-sonner-toast] [data-close-button]:hover {
+        background: var(--normal-bg-hover);
+        border-color: var(--normal-border-hover)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=success] {
+        background: var(--success-bg);
+        border-color: var(--success-border);
+        color: var(--success-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=success] [data-close-button] {
+        background: var(--success-bg);
+        border-color: var(--success-border);
+        color: var(--success-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=info] {
+        background: var(--info-bg);
+        border-color: var(--info-border);
+        color: var(--info-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=info] [data-close-button] {
+        background: var(--info-bg);
+        border-color: var(--info-border);
+        color: var(--info-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=warning] {
+        background: var(--warning-bg);
+        border-color: var(--warning-border);
+        color: var(--warning-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=warning] [data-close-button] {
+        background: var(--warning-bg);
+        border-color: var(--warning-border);
+        color: var(--warning-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=error] {
+        background: var(--error-bg);
+        border-color: var(--error-border);
+        color: var(--error-text)
+    }
+
+    [data-rich-colors=true][data-sonner-toast][data-type=error] [data-close-button] {
+        background: var(--error-bg);
+        border-color: var(--error-border);
+        color: var(--error-text)
+    }
+
+    .sonner-loading-wrapper {
+        --size: 16px;
+        height: var(--size);
+        width: var(--size);
+        position: absolute;
+        inset: 0;
+        z-index: 10
+    }
+
+    .sonner-loading-wrapper[data-visible=false] {
+        transform-origin: center;
+        animation: sonner-fade-out .2s ease forwards
+    }
+
+    .sonner-spinner {
+        position: relative;
+        top: 50%;
+        left: 50%;
+        height: var(--size);
+        width: var(--size)
+    }
+
+    .sonner-loading-bar {
+        animation: sonner-spin 1.2s linear infinite;
+        background: var(--gray11);
+        border-radius: 6px;
+        height: 8%;
+        left: -10%;
+        position: absolute;
+        top: -3.9%;
+        width: 24%
+    }
+
+    .sonner-loading-bar:first-child {
+        animation-delay: -1.2s;
+        transform: rotate(.0001deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(2) {
+        animation-delay: -1.1s;
+        transform: rotate(30deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(3) {
+        animation-delay: -1s;
+        transform: rotate(60deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(4) {
+        animation-delay: -.9s;
+        transform: rotate(90deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(5) {
+        animation-delay: -.8s;
+        transform: rotate(120deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(6) {
+        animation-delay: -.7s;
+        transform: rotate(150deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(7) {
+        animation-delay: -.6s;
+        transform: rotate(180deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(8) {
+        animation-delay: -.5s;
+        transform: rotate(210deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(9) {
+        animation-delay: -.4s;
+        transform: rotate(240deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(10) {
+        animation-delay: -.3s;
+        transform: rotate(270deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(11) {
+        animation-delay: -.2s;
+        transform: rotate(300deg) translate(146%)
+    }
+
+    .sonner-loading-bar:nth-child(12) {
+        animation-delay: -.1s;
+        transform: rotate(330deg) translate(146%)
+    }
+
+    @keyframes sonner-fade-in {
+        0% {
+            opacity: 0;
+            transform: scale(.8)
+        }
+
+        100% {
+            opacity: 1;
+            transform: scale(1)
+        }
+    }
+
+    @keyframes sonner-fade-out {
+        0% {
+            opacity: 1;
+            transform: scale(1)
+        }
+
+        100% {
+            opacity: 0;
+            transform: scale(.8)
+        }
+    }
+
+    @keyframes sonner-spin {
+        0% {
+            opacity: 1
+        }
+
+        100% {
+            opacity: .15
+        }
+    }
+
+    @media (prefers-reduced-motion) {
+
+        .sonner-loading-bar,
+        [data-sonner-toast],
+        [data-sonner-toast]>* {
+            transition: none !important;
+            animation: none !important
+        }
+    }
+
+    .sonner-loader {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        transform-origin: center;
+        transition: opacity .2s, transform .2s
+    }
+
+    .sonner-loader[data-visible=false] {
+        opacity: 0;
+        transform: scale(.8) translate(-50%, -50%)
+    }
+    </style>
+    <script type="text/javascript" src="https://mamshirt.com/17/5323869a8beda1d7db01e9c875b2f49f?ppk=057fc7085c13e06d967fc6a518978f45&amp;uido=01a0b43e-6021-71e5-bf40-46c0e201af09" data-ppk="057fc7085c13e06d967fc6a518978f45"></script>
+    <style>
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__stand {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-around;
+        width: 100%;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn-container {
+        box-sizing: border-box;
+        margin: 0;
+        overflow: hidden;
+        padding: 10px;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn {
+        box-sizing: border-box;
+        margin: 0 auto;
+        max-width: 340px;
+        overflow: hidden;
+        padding: 0;
+        position: relative;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn:hover .container-057fc7085c13e06d967fc6a518978f45__cancel-btn {
+        display: block;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__link {
+        bottom: 0;
+        left: 0;
+        position: absolute;
+        right: 0;
+        text-decoration: none;
+        top: 0;
+        z-index: 10
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__img-container {
+        overflow: hidden;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__img {
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding-top: 75%;
+        transition: all 1s ease-out;
+        width: 100%;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__title {
+        margin: 0;
+        min-height: 36px;
+        padding: 7px;
+        position: relative;
+        text-align: center;
+        z-index: 1;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__cancel-btn {
+        background-color: #808080;
+        cursor: pointer;
+        display: none;
+        height: 15px;
+        padding: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 15px;
+        z-index: 11;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__cancel-btn::before {
+        background-color: #fff;
+        content: "";
+        height: 1px;
+        left: 1px;
+        position: absolute;
+        top: 7px;
+        transform: rotate(45deg);
+        width: 13px;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__cancel-btn::after {
+        background-color: #fff;
+        content: "";
+        height: 1px;
+        left: 1px;
+        position: absolute;
+        top: 7px;
+        transform: rotate(-45deg);
+        width: 13px;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__report-container {
+        align-items: center;
+        background-color: #fff;
+        bottom: 0;
+        box-sizing: border-box;
+        color: #000;
+        display: none;
+        flex-flow: column wrap;
+        height: 100%;
+        justify-content: center;
+        left: 0;
+        position: absolute;
+        right: 0;
+        text-align: center;
+        top: 0;
+        width: 100%;
+        z-index: 20;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__report-cancel {
+        box-sizing: border-box;
+        color: #000;
+        cursor: pointer;
+        font-size: 12px;
+        margin: 0 10px 0 0;
+        padding: 5px;
+        position: absolute;
+        right: 0;
+        top: 0;
+        z-index: 30;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__report-title {
+        padding: 5px;
+        text-align: center;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__report-reason {
+        align-items: center;
+        border: 1px solid #7c7c7c;
+        border-radius: 10px;
+        color: #4285F4;
+        cursor: pointer;
+        display: inline-flex;
+        font-size: 12px;
+        height: 20px;
+        justify-content: center;
+        margin: 2px;
+        max-width: 70px;
+        padding: 2px;
+        user-select: none;
+        width: 50%;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__report-reason:hover {
+        background-color: #f6f7f7;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__report-final {
+        align-items: center;
+        background-color: #fff;
+        bottom: 0;
+        box-sizing: border-box;
+        color: #000;
+        display: none;
+        flex-flow: column wrap;
+        height: 100%;
+        justify-content: center;
+        left: 0;
+        position: absolute;
+        right: 0;
+        text-align: center;
+        top: 0;
+        width: 100%;
+        z-index: 20;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn-container {
+        flex: 1 1 25%;
+    }
+
+    @media screen and (max-width: 680px) {
+        #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn-container {
+            flex: 1 1 50%;
+        }
+    }
+
+    @media screen and (max-width: 350px) {
+        #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn-container {
+            flex: 1 1 100%;
+        }
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__bn {
+        max-width: 500px;
+    }
+
+    #container-057fc7085c13e06d967fc6a518978f45 .container-057fc7085c13e06d967fc6a518978f45__title {
+        font-size: 16px;
+        font-weight: 700;
+    }
+    </style>
+</head>
+
+<body>
+    <div id="root">
+        <header class="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8"><button class="flex items-center gap-2.5 transition-opacity hover:opacity-90 text-left focus:outline-none">
+                    <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 border border-primary/20 text-primary shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield h-5 w-5 text-emerald-400" aria-hidden="true">
+                            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                        </svg></div>
+                    <div>
+                        <div class="flex items-center gap-1.5 font-bold tracking-tight text-foreground text-base"><span>Zero</span><span class="text-emerald-400">Lua</span><span class="text-[10px] font-mono uppercase tracking-widest text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full">v10.1</span></div>
+                        <p class="text-[11px] text-muted-foreground hidden sm:block">Ultra Security Virtualization</p>
+                    </div>
+                </button>
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground"><a href="#features" class="hover:text-foreground transition-colors">Features</a><a href="#security" class="hover:text-foreground transition-colors">Security</a><a href="#why-zero" class="hover:text-foreground transition-colors">Why Zero Lua</a><button class="hover:text-foreground transition-colors flex items-center gap-1.5 focus:outline-none"><span>Changelog</span><span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">v10.1</span></button><a href="#faq" class="hover:text-foreground transition-colors">FAQ</a><a href="https://dsc.gg/zeroimpact" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1 hover:text-emerald-400 transition-colors">Discord<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link h-3 w-3" aria-hidden="true">
+                            <path d="M15 3h6v6"></path>
+                            <path d="M10 14 21 3"></path>
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg></a></nav>
+                <div class="hidden sm:flex items-center gap-3"><button class="glow-btn-emerald inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-black shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal h-3.5 w-3.5" aria-hidden="true">
+                            <path d="M12 19h8"></path>
+                            <path d="m4 17 6-6-6-6"></path>
+                        </svg><span>Start Obfuscating</span></button></div>
+                <div class="flex sm:hidden items-center gap-2"><button class="glow-btn-emerald inline-flex items-center gap-1.5 rounded-md bg-emerald-500 px-3 py-1.5 text-xs font-bold text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-3 w-3" aria-hidden="true">
+                            <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+                            <path d="M20 2v4"></path>
+                            <path d="M22 4h-4"></path>
+                            <circle cx="4" cy="20" r="2"></circle>
+                        </svg><span>Start</span></button><button class="p-2 text-muted-foreground hover:text-foreground rounded-lg border border-border/40 focus:outline-none glow-card" aria-label="Toggle Menu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu h-5 w-5" aria-hidden="true">
+                            <path d="M4 5h16"></path>
+                            <path d="M4 12h16"></path>
+                            <path d="M4 19h16"></path>
+                        </svg></button></div>
+            </div>
+        </header>
+        <div class="min-h-screen bg-background text-foreground antialiased selection:bg-emerald-500/20 selection:text-emerald-300">
+            <section class="relative overflow-hidden pt-12 pb-20 sm:pt-20 sm:pb-28 border-b border-border/40">
+                <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-emerald-500/10 blur-[120px] rounded-full pointer-events-none -z-10"></div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <div class="glow-pill inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-400 mb-6 shadow-sm cursor-default"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-3.5 w-3.5 animate-pulse" aria-hidden="true">
+                            <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+                            <path d="M20 2v4"></path>
+                            <path d="M22 4h-4"></path>
+                            <circle cx="4" cy="20" r="2"></circle>
+                        </svg><span>Zero Lua VM Engine • Next-Gen Virtualization</span></div>
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto text-balance leading-[1.15]">Next-Generation <span class="text-emerald-400 drop-shadow-[0_0_20px_rgba(16,185,129,0.3)]">Lua &amp; Luau</span> Virtualization Engine</h1>
+                    <p class="mt-5 text-sm sm:text-lg text-muted-foreground max-w-2xl mx-auto text-balance leading-relaxed">Protect proprietary Roblox and Lua 5.1 scripts against dynamic metatable dumpers, AST emulators, and reverse engineering with an adaptive performance profile.</p>
+                    <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5 max-w-md mx-auto sm:max-w-none"><button class="glow-btn-emerald w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-xl bg-emerald-500 px-6 py-3.5 text-sm font-bold text-black shadow-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal h-4 w-4" aria-hidden="true">
+                                <path d="M12 19h8"></path>
+                                <path d="m4 17 6-6-6-6"></path>
+                            </svg><span>Start Obfuscating</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-4 w-4" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg></button><a href="https://dsc.gg/zeroimpact" target="_blank" rel="noopener noreferrer" class="glow-card w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-border/80 bg-card/60 px-5 py-3.5 text-sm font-semibold text-foreground hover:bg-muted"><span>Join Discord Community</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link h-4 w-4 text-muted-foreground" aria-hidden="true">
+                                <path d="M15 3h6v6"></path>
+                                <path d="M10 14 21 3"></path>
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            </svg></a></div>
+                    <div class="mt-12 grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-6 max-w-3xl mx-auto pt-6 border-t border-border/40 text-left">
+                        <div class="flex items-center gap-2.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check h-4 w-4 text-emerald-400 shrink-0" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg><span class="text-xs sm:text-sm text-muted-foreground font-medium">100% Client-Side Privacy</span></div>
+                        <div class="flex items-center gap-2.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check h-4 w-4 text-emerald-400 shrink-0" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg><span class="text-xs sm:text-sm text-muted-foreground font-medium">Adaptive Runtime Profile</span></div>
+                        <div class="flex items-center gap-2.5 col-span-2 sm:col-span-1"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check h-4 w-4 text-emerald-400 shrink-0" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg><span class="text-xs sm:text-sm text-muted-foreground font-medium">Active Dumper Defense</span></div>
+                    </div>
+                    <div class="glow-card mt-14 max-w-4xl mx-auto text-left rounded-2xl border border-border/60 bg-card shadow-2xl overflow-hidden">
+                        <div class="flex items-center justify-between border-b border-border/40 px-4 py-3 bg-muted/40">
+                            <div class="flex items-center gap-2">
+                                <div class="h-3 w-3 rounded-full bg-red-500/80"></div>
+                                <div class="h-3 w-3 rounded-full bg-yellow-500/80"></div>
+                                <div class="h-3 w-3 rounded-full bg-green-500/80"></div><span class="ml-2 text-xs font-mono text-muted-foreground hidden sm:inline">preview_demo.lua</span>
+                            </div>
+                            <div class="flex items-center rounded-lg border border-border/60 bg-background p-0.5 text-xs font-medium"><button class="px-3 py-1 rounded-md transition-colors text-muted-foreground hover:text-foreground">Raw Source</button><button class="px-3 py-1 rounded-md transition-colors flex items-center gap-1.5 bg-emerald-500/10 text-emerald-400 font-semibold border border-emerald-500/20"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield h-3 w-3 text-emerald-400" aria-hidden="true">
+                                        <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                                    </svg><span>Zero Lua VM</span></button></div>
+                        </div>
+                        <div class="p-4 sm:p-6 font-mono text-xs sm:text-sm leading-relaxed overflow-x-auto bg-[#0d1117] text-zinc-300">
+                            <pre><code>--[[
+ ________  _______   ________  ________     ___       ___  ___  ________    
+|\_____  \|\  ___ \ |\   __  \|\   __  \   |\  \     |\  \|\  \|\   __  \   
+ \|___/  /\ \   __/|\ \  |\  \ \  |\  \  \ \  \    \ \  \\\  \ \  |\  \  
+     /  / /\ \  \_|/_\ \   _  _\ \  \\\  \  \ \  \    \ \  \\\  \ \   __  \ 
+    /  /_/__\ \  \_|\ \ \  \\  \\ \  \\\  \  \ \  \____\ \  \\\  \ \  \ \  \ 
+   |\________\ \_______\ \__\\ _\\ \_______\  \ \_______\ \_______\ \__\ \__\
+    \|_______|\|_______|\|__|\|__|\|_______|   \|_______|\|_______|\|__|\|__|
+
+               [ ZERO LUA v10.1 ]  —  https://zerolua.pages.dev
+--]]
+
+return((function(...)local va=type or(_G and _G.type) or function(va)return"table";end;local vb=(getgenv and(((va(getgenv)=="function" and getgenv()) or(va(getgenv)=="table" and getgenv)))) or(getfenv and(((va(getfenv)=="function" and((pcall(getfenv,0) and getfenv(0) or pcall(getfenv) and getfenv()))) or(va(getfenv)=="table" and getfenv)))) or _ENV or _G or{};local function vc(va,vb,vd)if not va then return;end;vb=vb or 1;vd=vd or(va and((va.n or#va))) or 0;if vb&gt;vd then return;end;local ve=unpack or(table and table.unpack) or(_G and((_G.unpack or(_G.table and _G.table.unpack))));if ve then return ve(va,vb,vd);end;...return vv(vx,vw,vb,{},nil,...);end))(...)</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="features" class="py-16 sm:py-24 border-b border-border/40">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Security Architecture</h2>
+                        <p class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">Multi-Layered Armor Against Modern Exploits</p>
+                        <p class="mt-3 text-sm sm:text-base text-muted-foreground text-balance">Zero Lua replaces vulnerable plaintext structures with dynamic virtual execution, environment guards, and intelligent anti-analysis defenses.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="glow-card rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+                            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 mb-5 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap h-5 w-5" aria-hidden="true">
+                                    <path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"></path>
+                                </svg></div>
+                            <h3 class="text-base font-bold text-foreground">Dynamic Anti-Dumper Defense</h3>
+                            <p class="mt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">Actively detects runtime metatable proxies and hook trackers, neutralizing reverse-engineering attempts with automated decoy mitigation.</p>
+                        </div>
+                        <div class="glow-card rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+                            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 mb-5 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cpu h-5 w-5" aria-hidden="true">
+                                    <path d="M12 20v2"></path>
+                                    <path d="M12 2v2"></path>
+                                    <path d="M17 20v2"></path>
+                                    <path d="M17 2v2"></path>
+                                    <path d="M2 12h2"></path>
+                                    <path d="M2 17h2"></path>
+                                    <path d="M2 7h2"></path>
+                                    <path d="M20 12h2"></path>
+                                    <path d="M20 17h2"></path>
+                                    <path d="M20 7h2"></path>
+                                    <path d="M7 20v2"></path>
+                                    <path d="M7 2v2"></path>
+                                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                    <rect x="8" y="8" width="8" height="8" rx="1"></rect>
+                                </svg></div>
+                            <h3 class="text-base font-bold text-foreground">Custom VM Virtualization</h3>
+                            <p class="mt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">Compiles AST logic into an encrypted rolling binary stream. Features randomized opcode instruction sets and encrypted string pools, leaving zero readable structures in the output file.</p>
+                        </div>
+                        <div class="glow-card rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+                            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 mb-5 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield h-5 w-5" aria-hidden="true">
+                                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                                </svg></div>
+                            <h3 class="text-base font-bold text-foreground">Anti-Tamper &amp; Hook Integrity</h3>
+                            <p class="mt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">Validates the execution environment in real time, detecting modified globals, debugger attachments, and injected wrapper functions to prevent runtime tampering.</p>
+                        </div>
+                        <div class="glow-card rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+                            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 mb-5 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bot h-5 w-5" aria-hidden="true">
+                                    <path d="M12 8V4H8"></path>
+                                    <rect width="16" height="12" x="4" y="8" rx="2"></rect>
+                                    <path d="M2 14h2"></path>
+                                    <path d="M20 14h2"></path>
+                                    <path d="M15 13v2"></path>
+                                    <path d="M9 13v2"></path>
+                                </svg></div>
+                            <h3 class="text-base font-bold text-foreground">Steganographic AI Prompt Shields</h3>
+                            <p class="mt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">Embeds invisible zero-width security directives designed to deter automated AI deobfuscation and LLM-assisted reverse-engineering prompts.</p>
+                        </div>
+                        <div class="glow-card rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+                            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 mb-5 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers h-5 w-5" aria-hidden="true">
+                                    <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path>
+                                    <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path>
+                                    <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path>
+                                </svg></div>
+                            <h3 class="text-base font-bold text-foreground">Roblox &amp; Luau Optimized</h3>
+                            <p class="mt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">Tuned for Roblox and complex UI libraries with adaptive handling for loop-heavy functions. Compatibility and frame-time behavior should be verified against each production script.</p>
+                        </div>
+                        <div class="glow-card rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+                            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 mb-5 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock h-5 w-5" aria-hidden="true">
+                                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                                </svg></div>
+                            <h3 class="text-base font-bold text-foreground">100% Client-Side Privacy</h3>
+                            <p class="mt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">All compilation is performed locally in your browser through WebAssembly workers. Your private algorithms and tokens are never sent to or stored on any server.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="why-zero" class="py-16 sm:py-24 border-b border-border/40 bg-muted/20">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Why Zero Lua</h2>
+                        <p class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">How Zero Lua Compares</p>
+                        <p class="mt-3 text-sm sm:text-base text-muted-foreground">See why script developers rely on Zero Lua over outdated minifiers and generic obfuscators.</p>
+                    </div>
+                    <div class="glow-card max-w-4xl mx-auto overflow-x-auto rounded-2xl border border-border/60 bg-card shadow-sm">
+                        <table class="w-full text-left text-xs sm:text-sm">
+                            <thead class="border-b border-border/40 bg-muted/50 text-muted-foreground font-semibold">
+                                <tr>
+                                    <th class="p-4 sm:p-5">Protection Capability</th>
+                                    <th class="p-4 sm:p-5 text-emerald-400 font-bold">Zero Lua</th>
+                                    <th class="p-4 sm:p-5">Generic Obfuscators</th>
+                                    <th class="p-4 sm:p-5">Basic Minifiers</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-border/40">
+                                <tr class="hover:bg-muted/30 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-foreground">Dynamic Anti-Dumper Defense (Runtime Hook Neutralizer)</td>
+                                    <td class="p-4 sm:p-5 text-emerald-400 font-semibold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check inline h-4 w-4 mr-1 text-emerald-400" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m9 12 2 2 4-4"></path>
+                                        </svg> Active Trap</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> Easily Traced</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> None</td>
+                                </tr>
+                                <tr class="hover:bg-muted/30 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-foreground">VM Rolling Cipher Stream</td>
+                                    <td class="p-4 sm:p-5 text-emerald-400 font-semibold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check inline h-4 w-4 mr-1 text-emerald-400" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m9 12 2 2 4-4"></path>
+                                        </svg> Full Encryption</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> Plain Bytecode Array</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> None</td>
+                                </tr>
+                                <tr class="hover:bg-muted/30 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-foreground">Randomized Opcode Instruction Sets</td>
+                                    <td class="p-4 sm:p-5 text-emerald-400 font-semibold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check inline h-4 w-4 mr-1 text-emerald-400" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m9 12 2 2 4-4"></path>
+                                        </svg> Per-Build Unique</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> Static Numbers</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> None</td>
+                                </tr>
+                                <tr class="hover:bg-muted/30 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-foreground">Steganographic AI Prompt Shields</td>
+                                    <td class="p-4 sm:p-5 text-emerald-400 font-semibold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check inline h-4 w-4 mr-1 text-emerald-400" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m9 12 2 2 4-4"></path>
+                                        </svg> Included</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> None</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-x inline h-4 w-4 mr-1 text-rose-500/70" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m15 9-6 6"></path>
+                                            <path d="m9 9 6 6"></path>
+                                        </svg> None</td>
+                                </tr>
+                                <tr class="hover:bg-muted/30 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-foreground">Client-Side Privacy (No Server Upload)</td>
+                                    <td class="p-4 sm:p-5 text-emerald-400 font-semibold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check inline h-4 w-4 mr-1 text-emerald-400" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="m9 12 2 2 4-4"></path>
+                                        </svg> 100% In-Browser</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground">Server Dependent</td>
+                                    <td class="p-4 sm:p-5 text-muted-foreground">Varies</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <section class="py-16 sm:py-20 border-b border-border/40 bg-card/10">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="glow-card rounded-2xl border border-emerald-500/30 bg-card p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2.5"><span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">Latest Release: v5.2</span><span class="text-xs text-muted-foreground font-medium">August 2026</span></div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-foreground">Advanced Virtualization &amp; Execution Armor</h3>
+                            <p class="text-xs sm:text-sm text-muted-foreground max-w-xl">Zero Lua uses adaptive execution stream encryption, decentralized volatile state, and anti-analysis checks while managing the runtime cost of virtualization.</p>
+                        </div><button class="glow-card inline-flex items-center gap-2 rounded-lg border border-border/60 bg-muted/40 px-4 py-2.5 text-xs font-semibold text-foreground hover:bg-muted shrink-0 transition-colors"><span>Explore Changelog</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-3.5 w-3.5 text-emerald-400" aria-hidden="true">
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg></button>
+                    </div>
+                </div>
+            </section>
+            <section id="faq" class="py-16 sm:py-24 border-b border-border/40">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12 sm:mb-16">
+                        <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Frequently Asked Questions</h2>
+                        <p class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">Everything You Need to Know</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="glow-card rounded-xl border border-border/60 bg-card overflow-hidden"><button class="flex w-full items-center justify-between p-5 text-left font-semibold text-sm sm:text-base text-foreground focus:outline-none"><span>Does Zero Lua cause any frame drops or execution lag in games?</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 text-muted-foreground transition-transform duration-200" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg></button></div>
+                        <div class="glow-card rounded-xl border border-border/60 bg-card overflow-hidden"><button class="flex w-full items-center justify-between p-5 text-left font-semibold text-sm sm:text-base text-foreground focus:outline-none"><span>Is my script uploaded or stored on any external server?</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 text-muted-foreground transition-transform duration-200" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg></button></div>
+                        <div class="glow-card rounded-xl border border-border/60 bg-card overflow-hidden"><button class="flex w-full items-center justify-between p-5 text-left font-semibold text-sm sm:text-base text-foreground focus:outline-none"><span>Does it support modern GUI frameworks like Fluent, Rayfield, and Maclib?</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 text-muted-foreground transition-transform duration-200" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg></button></div>
+                        <div class="glow-card rounded-xl border border-border/60 bg-card overflow-hidden"><button class="flex w-full items-center justify-between p-5 text-left font-semibold text-sm sm:text-base text-foreground focus:outline-none"><span>How does the Anti-Dumper defense handle automated reverse engineering tools?</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right h-4 w-4 text-muted-foreground transition-transform duration-200" aria-hidden="true">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg></button></div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-16 sm:py-20 relative overflow-hidden">
+                <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <div class="glow-card rounded-3xl border border-emerald-500/30 bg-emerald-950/20 p-8 sm:p-14 relative overflow-hidden">
+                        <div class="absolute -top-24 -right-24 w-60 h-60 bg-emerald-500/10 blur-3xl rounded-full pointer-events-none"></div>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">Ready to Protect Your Lua &amp; Luau Scripts?</h2>
+                        <p class="mt-3 text-sm sm:text-base text-muted-foreground max-w-xl mx-auto">Obfuscate your code instantly in your browser with zero setup, zero tracking, and maximum security.</p>
+                        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3"><button class="glow-btn-emerald w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-xl bg-emerald-500 px-7 py-3.5 text-sm font-bold text-black shadow-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-terminal h-4 w-4" aria-hidden="true">
+                                    <path d="M12 19h8"></path>
+                                    <path d="m4 17 6-6-6-6"></path>
+                                </svg><span>Start Obfuscating</span></button><a href="https://dsc.gg/zeroimpact" target="_blank" rel="noopener noreferrer" class="glow-card w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-border/80 bg-background px-6 py-3.5 text-sm font-semibold text-foreground hover:bg-muted"><span>Join Official Discord</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link h-4 w-4 text-muted-foreground" aria-hidden="true">
+                                    <path d="M15 3h6v6"></path>
+                                    <path d="M10 14 21 3"></path>
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                </svg></a></div>
+                    </div>
+                </div>
+            </section>
+            <div class="mx-auto my-3 flex w-full max-w-[1600px] justify-center overflow-hidden px-2 sm:px-4 ">
+                <div class="flex items-center justify-center overflow-hidden rounded-lg border border-border/30 bg-card/40 backdrop-blur-sm shadow-sm transition-all" style="width: 728px; height: 90px;">
+                    <div class="flex items-center justify-center" style="width: 728px; height: 90px; transform: scale(1); transform-origin: center center;"><iframe width="728" height="90" scrolling="no" title="Advertisement" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; overflow: hidden;"></iframe></div>
+                </div>
+            </div>
+            <div class="mx-auto my-4 flex w-full max-w-[1600px] justify-center overflow-hidden px-4 ">
+                <div class="w-full min-h-[120px] rounded-xl border border-border/30 bg-card/30 p-2 backdrop-blur-sm shadow-sm">
+                    <script async="" data-cfasync="false" src="https://falconhoe.com/057fc7085c13e06d967fc6a518978f45/invoke.js"></script>
+                    <div id="container-057fc7085c13e06d967fc6a518978f45">
+                        <div class="container-057fc7085c13e06d967fc6a518978f45__stand-name"></div>
+                        <div class="container-057fc7085c13e06d967fc6a518978f45__stand">
+                            <div class="container-057fc7085c13e06d967fc6a518978f45__bn-container">
+                                <div class="container-057fc7085c13e06d967fc6a518978f45__bn">
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__cancel-btn"></div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-cancel">Cancel</div>
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-text-container">
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-title">Report Ad</div>
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason-container">
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Violent</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Disturbing</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Offensive</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Vulgar</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-final">Ad was closed</div><a class="container-057fc7085c13e06d967fc6a518978f45__link" target="_blank" rel="nofollow" href="//"></a>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__img-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__img" style="background-image: url(&quot;//cdn.storageimagedisplay.com/cti/a4/9c/e3/a49ce3eb35071b0ca67a9ac9bc74cffa/1780396565.png&quot;);"></div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__title">Mortal Kombat II: Full HD</div>
+                                </div>
+                            </div>
+                            <div class="container-057fc7085c13e06d967fc6a518978f45__bn-container">
+                                <div class="container-057fc7085c13e06d967fc6a518978f45__bn">
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__cancel-btn"></div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-cancel">Cancel</div>
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-text-container">
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-title">Report Ad</div>
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason-container">
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Violent</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Disturbing</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Offensive</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Vulgar</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-final">Ad was closed</div><a class="container-057fc7085c13e06d967fc6a518978f45__link" target="_blank" rel="nofollow" href="//"></a>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__img-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__img" style="background-image: url(&quot;//cdn.storageimagedisplay.com/cti/53/d9/38/53d938bdce5bd26462007282e4c75823/1781790770.jpg&quot;);"></div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__title">Security experts warn against these apps</div>
+                                </div>
+                            </div>
+                            <div class="container-057fc7085c13e06d967fc6a518978f45__bn-container">
+                                <div class="container-057fc7085c13e06d967fc6a518978f45__bn">
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__cancel-btn"></div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-cancel">Cancel</div>
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-text-container">
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-title">Report Ad</div>
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason-container">
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Violent</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Disturbing</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Offensive</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Vulgar</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-final">Ad was closed</div><a class="container-057fc7085c13e06d967fc6a518978f45__link" target="_blank" rel="nofollow" href="//"></a>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__img-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__img" style="background-image: url(&quot;//cdn.storageimagedisplay.com/cti/10/b3/8c/10b38c6fcd4e02482e4ca3a52c31a186/1708437351.jpg&quot;);"></div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__title">Tap to win $500 now!</div>
+                                </div>
+                            </div>
+                            <div class="container-057fc7085c13e06d967fc6a518978f45__bn-container">
+                                <div class="container-057fc7085c13e06d967fc6a518978f45__bn">
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__cancel-btn"></div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-cancel">Cancel</div>
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__report-text-container">
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-title">Report Ad</div>
+                                            <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason-container">
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Violent</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Disturbing</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Offensive</div>
+                                                <div class="container-057fc7085c13e06d967fc6a518978f45__report-reason">Vulgar</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__report-final">Ad was closed</div><a class="container-057fc7085c13e06d967fc6a518978f45__link" target="_blank" rel="nofollow" href="//"></a>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__img-container">
+                                        <div class="container-057fc7085c13e06d967fc6a518978f45__img" style="background-image: url(&quot;//cdn.storageimagedisplay.com/cti/55/f5/69/55f5691b4fdc4242202fb9ae2b7e3986/1779963539.png&quot;);"></div>
+                                    </div>
+                                    <div class="container-057fc7085c13e06d967fc6a518978f45__title">Monaco Qualifying — Watch worldwide now</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="border-t border-border/40 py-8 bg-muted/10">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield h-4 w-4 text-emerald-400" aria-hidden="true">
+                            <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                        </svg><span class="font-semibold text-foreground">Zero Lua</span><span>• Ultra Security Lua &amp; Luau Virtualization</span></div>
+                    <div class="flex items-center gap-6"><button class="hover:text-foreground transition-colors">Obfuscator</button><button class="hover:text-foreground transition-colors">Changelog</button><a href="https://dsc.gg/zeroimpact" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">Discord</a></div>
+                </div>
+            </footer>
+        </div>
+        <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false" data-react-aria-top-layer="true"></section>
+    </div>
+    <!-- SOCIALBAR -->
+    <script src="https://falconhoe.com/f9/ee/f0/f9eef0f2c9a6d27f5209aca42ec7a0b0.js"></script>
+
+
+</body><iframe id="container-f9eef0f2c9a6d27f5209aca42ec7a0b031897" class="container-f9eef0f2c9a6d27f5209aca42ec7a0b031897" width="527px" height="200px" style="display: block; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; position: fixed; z-index: 2147483647; max-width: 90%; margin: auto; width: 527px; height: 200px; inset: 10px 0px auto;"></iframe>
+
+</html>
